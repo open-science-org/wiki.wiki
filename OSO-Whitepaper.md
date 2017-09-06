@@ -205,3 +205,7 @@ The collective output of the scientific community is fundamentally dependent on 
 ## Drawbacks of OSO
 1.
 2.
+
+## TO DO
+1. Design a better decentralized publishing model
+2. Implement a simple version of Interplanetary Idea System (IPIS)
