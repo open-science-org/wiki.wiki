@@ -187,7 +187,7 @@ The value created by an IPIS object flows upstream until it reaches the funding 
 
 ### Cost of storage
 Publications will be stored as IPFS objects in a self-healing decentralized peer-to-peer network sustained by proof-of-storage (Vorick & Champine, 2014; Baumgart & Mies, 2007). The protocol describing the storage network hosting the publications will be a subset of IPIS protocol which itself will be a subset of the OSO protocol. The storage nodes will be paid in OSO tokens from the OSO reserve fund and the cost of storage of an IPFS object will be dependent on its size and access rate. The storage can be outsourced to any proof-of-storage peer-to-peer network if required.
-
+https://github.com/open-science-org/storage
 
 ## Conclusion
 The collective output of the scientific community is fundamentally dependent on the environment in which the members interact with each other. Current scientific ecosystem is closed, biased, slow, and inefficient in general. An open, fair, fast, and efficient scientific ecosystem can be created using blockchain technology (or its variants). In this publication, open science organization (OSO) — a flexible decentralized autonomous organization (DAO) — was proposed. All processes in the OSO ecosystem will be open and democratic.
