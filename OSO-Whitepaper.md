@@ -201,6 +201,7 @@ The collective output of the scientific community is fundamentally dependent on 
 3. cross organizations collaboration
 4. Incorporating research entities form private companies and security agencies
 5. Protecting business interests while making everything transparent
+6. Importing existing publications
 
 ## Drawbacks of OSO
 1.
